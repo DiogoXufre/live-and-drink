@@ -1,0 +1,13 @@
+# Live and Drink: a field guide to Caves of Qud
+
+An unofficial, fan-made guide that takes a new player from their first steps out of Joppa to the endgame of *Caves of Qud*: settings and controls, character creation, the first day, combat, survival, progression, the world, the main quest (with every spoiler hidden until you ask), a bestiary, build codes and a glossary. It also has a point-buy planner, a penetration calculator, an interactive world map and checklists that remember your progress.
+
+## Credits and licence
+
+- **Unofficial fan guide.** It is not made, endorsed or reviewed by Freehold Games or Kitfox Games.
+- *Caves of Qud*, its name, characters, world and all game art used here (sprites, interface art, painted backdrops and the world map) belong to **Freehold Games**. They appear only to illustrate a free, non-commercial fan guide.
+- Game data and much of the information are adapted from the community [Caves of Qud Wiki](https://wiki.cavesofqud.com/), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The guide's own text is shared under the same licence.
+
+## How it is hosted
+
+A static site: `index.html` plus the `img` folder, served by GitHub Pages from the `main` branch. Written in December 2026 for game version 1.0 and the Diaspora Early Access.
