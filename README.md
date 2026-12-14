@@ -1,6 +1,8 @@
 # Live and Drink: a field guide to Caves of Qud
 
-An unofficial, fan-made guide that takes a new player from their first steps out of Joppa to the endgame of *Caves of Qud*: settings and controls, character creation, the first day, combat, survival, progression, the world, the main quest (with every spoiler hidden until you ask), a bestiary, build codes and a glossary. It also has a point-buy planner, a penetration calculator, an interactive world map and checklists that remember your progress.
+**Read it at https://diogoxufre.github.io/live-and-drink/**
+
+An unofficial, fan-made guide that takes a new player from their first steps out of Joppa to the endgame of *Caves of Qud*: settings and controls, character creation, the first day, combat, survival, progression, the world, the main quest (with every spoiler hidden until you ask), a bestiary, build codes and a glossary. It also has a point-buy planner, a penetration calculator, an interactive world map, keyboard and controller maps (Xbox, PlayStation and Steam Deck) and checklists that remember your progress.
 
 ## Credits and licence
 
