@@ -1,0 +1,38 @@
+{
+ "name": "Live and Drink: a Caves of Qud field guide",
+ "short_name": "Live and Drink",
+ "description": "An unofficial, fan-made field guide to Caves of Qud for new players. Works offline once installed.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0d1d1d",
+ "theme_color": "#052a29",
+ "lang": "en",
+ "categories": [
+  "games",
+  "books",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "img/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
