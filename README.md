@@ -10,7 +10,7 @@ An unofficial, fan-made guide that takes a new player from their first steps out
 
 - **Unofficial fan guide.** It is not made, endorsed or reviewed by Freehold Games or Kitfox Games.
 - *Caves of Qud*, its name, characters, world and all game art used here (sprites, interface art, painted backdrops and the world map) belong to **Freehold Games**. They appear only to illustrate a free, non-commercial fan guide.
-- The small creature badges in the compendium are original drawings made for this guide, not game art. Each entry links to its page on the wiki, where you can see the creature itself.
+- The creature pictures in the compendium (`img/creatures.png`) are the game's sprites too, supplied for this guide. Each entry links to its page on the wiki.
 - Fonts: Pixelify Sans, IBM Plex Sans and Source Code Pro, under the SIL Open Font License 1.1 (licence texts in `fonts/`).
 - Game data and much of the information are adapted from the community [Caves of Qud Wiki](https://wiki.cavesofqud.com/), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The guide's own text is shared under the same licence.
 
