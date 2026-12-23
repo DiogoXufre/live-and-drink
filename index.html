@@ -6663,8 +6663,32 @@ $$('.gamepad').forEach(gp => {
 {
   const say = text => $$('.offline-status').forEach(el => { el.textContent = text; el.hidden = false; });
   if ('serviceWorker' in navigator && window.isSecureContext && $('link[rel="manifest"]')) {
-    navigator.serviceWorker.register('sw.js').catch(() => say('This browser could not save the guide for offline use.'));
-    navigator.serviceWorker.ready.then(() => say('Saved on this device: the guide now works without internet.'));
+    const sw = navigator.serviceWorker;
+    // This page was opened from the copy saved on the device. When a newer version of the guide has
+    // finished downloading and takes over, reload once so the reader sees it straight away, at the same spot.
+    const fromSavedCopy = !!sw.controller;
+    let reloading = false;
+    sw.addEventListener('controllerchange', () => {
+      if (!fromSavedCopy || reloading) return;
+      reloading = true;
+      try { sessionStorage.setItem('qfg:resume', JSON.stringify({ h: location.hash, y: Math.round(window.scrollY) })); } catch (e) {}
+      location.reload();
+    });
+    try {
+      const r = JSON.parse(sessionStorage.getItem('qfg:resume') || 'null');
+      sessionStorage.removeItem('qfg:resume');
+      if (r && r.h === location.hash) setTimeout(() => window.scrollTo(0, r.y), 80);
+    } catch (e) {}
+    sw.register('sw.js').then(reg => {
+      // An installed app can stay open for days: look for a new version when it comes back to the screen.
+      let checked = Date.now();
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState !== 'visible' || Date.now() - checked < 5 * 60 * 1000) return;
+        checked = Date.now();
+        reg.update().catch(() => {});
+      });
+    }).catch(() => say('This browser could not save the guide for offline use.'));
+    sw.ready.then(() => say('Saved on this device: the guide now works without internet.'));
   }
   let ask = null;
   const buttons = show => $$('.installbtn').forEach(b => { b.hidden = !show; });
